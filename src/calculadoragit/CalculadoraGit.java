@@ -17,8 +17,11 @@ public class CalculadoraGit {
         int a = 10;
         int b = 5;
         int c;
-        c = b + a;
-        System.out.println(c);
+        
+        System.out.println(a + b);
+        System.out.println(a - b);
+        System.out.println(a * b);
+        
        
     }
     
